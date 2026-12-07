@@ -1,0 +1,23 @@
+NFC Kartınız — statik site
+==========================
+
+Açmak için: index.html dosyasına çift tıkla. İnternet bağlantısı, sunucu ya da derleme adımı gerekmez.
+(İstersen bir yerel sunucuyla da açabilirsin: bu klasörde "python3 -m http.server" çalıştır, tarayıcıda http://localhost:8000 aç.)
+
+Sayfalar
+  index.html    Ana sayfa
+  urunler.html  Ürün kataloğu (Stand / Kart filtresi)
+  urun.html     Ürün sayfası — urun.html?model=stand&kanal=google gibi açılır
+                model: stand | kart     kanal: google | instagram | whatsapp | sahibinden | set
+
+Sık düzenlenecek yerler
+  js/data.js    Fiyatlar, kargo ücreti, Instagram linki, SSS, yorumlar, indirim kademeleri
+  images/       Ürün görselleri (aynı dosya adıyla değiştirirsen kod değişmez)
+
+Klasörler
+  css/    fonts.css (yerel fontlar), tokens.css (renk/tipografi/boşluk), site.css (bileşenler)
+  js/     icons.js (yerel ikon seti), data.js, common.js (menü, footer, balon, SSS), urun.js
+  fonts/  Plus Jakarta Sans + Inter (Türkçe karakter destekli, SIL OFL lisanslı)
+
+Not: Yorumlar, puanlar, istatistikler ve oranlar örnek içeriktir; her sayfanın altında belirtilir.
+Politika linkleri (Gizlilik, KVKK, İade, Mesafeli Satış) şimdilik boştur.

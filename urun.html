@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ürün — NFC Kartınız</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main class="wrap" style="padding-bottom:96px">
+<div class="crumbs"><a href="urunler.html">Ürünler</a><span>/</span><a id="crumbGroup" href="urunler.html">Standlar</a><span>/</span><b id="crumbName"></b></div>
+<div class="pd">
+<div class="gallery"><div class="main"><img id="mainImg" src="" alt=""></div><div class="thumbs" id="thumbs"></div></div>
+<div>
+<span class="badge b-success"><i></i>Stokta</span>
+<h1 id="name"></h1>
+<p class="intro" id="intro"></p>
+
+<div class="nfc-eyebrow step-lbl">1 · MODEL</div>
+<div class="choices" id="models"></div>
+
+<div class="nfc-eyebrow step-lbl">2 · KANAL</div>
+<div class="chips" id="channels"></div>
+
+<div class="nfc-eyebrow step-lbl">3 · ADET</div>
+<select class="qty" id="qty" aria-label="Adet"></select>
+<div class="tiers"><div class="tiers-head"><b><span data-i="layers"></span>Adet arttıkça birim fiyat düşer</b><small>Sipariş mesajında uygulanır</small></div><div class="tier-grid" id="tiers"></div></div>
+
+<div class="card buy"><div><small>Tahmini toplam</small><div class="total" id="total"></div><div class="sub" id="sub"></div></div>
+<a class="btn btn-ig btn-lg" id="orderBtn" href="#" target="_blank" rel="noopener"><span data-i="instagram"></span>Instagram’dan sipariş ver</a></div>
+
+<div class="benefits">
+<div class="benefit"><span class="tint t-signal"><span data-i="smartphone"></span></span>Tek dokunuşla açılır, uygulama gerektirmez</div>
+<div class="benefit"><span class="tint t-navy"><span data-i="battery-charging"></span></span>Pil ya da şarj yok — çip ürünün ömrü boyunca çalışır</div>
+<div class="benefit"><span class="tint t-trust"><span data-i="package-open"></span></span>Kutusundan çıkar çıkmaz kullanıma hazır gelir</div>
+<div class="benefit"><span class="tint t-signal"><span data-i="users"></span></span>Müşteri kendi telefonunu kullanır, senin cihazına gerek yok</div>
+<div class="benefit"><span class="tint t-navy"><span data-i="droplets"></span></span>Mat yüzey; silinebilir, tezgâh şartlarına dayanır</div>
+<div class="benefit"><span class="tint t-touch"><span data-i="palette"></span></span>Markana özel tasarım seçenekleri (yakında)</div>
+</div>
+
+<div class="timeline"><div class="nfc-eyebrow">SİPARİŞTEN TEZGÂHA</div>
+<div class="tl" id="tl"><div class="track"><div class="fill"></div></div>
+<div class="node"><span class="dot"><span data-i="shopping-bag"></span></span><b>Sipariş</b><span>Model ve kanalı seçip Instagram’dan yazıyorsun</span></div>
+<div class="node"><span class="dot"><span data-i="nfc"></span></span><b>Kodlama</b><span>Ürün, seçtiğin platforma göre kodlanıyor</span></div>
+<div class="node"><span class="dot"><span data-i="truck"></span></span><b>Kargo</b><span>Paket kargoya veriliyor, takip numarası geliyor</span></div>
+<div class="node"><span class="dot"><span data-i="package-check"></span></span><b>Teslimat</b><span>Kutudan çıkar, tezgâhına koy, kullan</span></div>
+</div></div>
+
+<div class="tabs" id="tabs"><button type="button" data-t="acikla" class="on">Açıklama</button><button type="button" data-t="icerik">Ürün içeriği</button><button type="button" data-t="kargo">Kargo</button><button type="button" data-t="iade">İade</button><button type="button" data-t="uyum">Uyumluluk</button></div>
+<div class="tab-body" id="tabBody"></div>
+</div>
+</div>
+
+<div class="block g4">
+<div class="trust lift top-signal"><span class="tint t-signal"><span data-i="truck"></span></span><div><b>Kargo</b><span>39 ₺ kargo ücreti, 1–2 iş günü</span></div></div>
+<div class="trust lift top-navy"><span class="tint t-navy"><span data-i="message-circle"></span></span><div><b>Müşteri Desteği</b><span>Instagram üzerinden yazabilirsin</span></div></div>
+<div class="trust lift top-trust"><span class="tint t-trust"><span data-i="package-check"></span></span><div><b>Kolay Sipariş</b><span>Model ve kanalı seç, mesajla sipariş ver</span></div></div>
+<div class="trust lift top-touch"><span class="tint t-touch"><span data-i="instagram"></span></span><div><b>Bize Ulaşın</b><span>Sorular için Instagram</span></div></div>
+</div>
+
+<div class="block impact">
+<div class="pic"><img src="images/urunler/stand-instagram-ofis.jpg" alt="Tezgâh üstünde NFC stand"></div>
+<div><div class="nfc-eyebrow">TEZGÂHINA RENK KAT</div><h2>Konuşmadan anlatan bir tezgâh</h2><p class="lead">Ürün, söylemek istediğin şeyi senin yerine söylüyor. Müşteri hesabı öderken telefonunu yaklaştırıyor, gerisi kendiliğinden oluyor.</p>
+<div class="irow hl"><b>%92</b><span>işletme, ürün geldikten sonra Google yorumlarının arttığını söyledi</span></div>
+<div class="irow"><b>%86</b><span>müşteri ürünü gördüğü ilk seferde dokundu</span></div>
+<div class="irow"><b>%78</b><span>işletme ikinci bir kanal için tekrar sipariş verdi</span></div>
+</div></div>
+
+<div class="block"><div class="sec-head"><div class="nfc-eyebrow">ÖNCE / SONRA</div><h2 id="baTitle"></h2><p id="baLead"></p></div><div id="ba"></div></div>
+
+<div class="block"><div class="rev-head"><div style="max-width:560px"><div class="nfc-eyebrow">MÜŞTERİ YORUMLARI</div><h2 style="margin:12px 0 0">Ürünü kullananlar ne diyor?</h2></div>
+<div class="card score"><b>4,9</b><div><span id="scoreStars"></span><small>120+ değerlendirme</small></div></div></div>
+<div class="g4" id="reviews"></div></div>
+
+<div class="block faq"><div><div class="nfc-eyebrow">SORU?</div><h2 id="faqTitle">Sıkça sorulan sorular</h2><p class="lead">Bu ürüne özel sorular ve genel bilgiler.</p><a class="ask" id="askLink" href="#" target="_blank" rel="noopener"><span data-i="message-circle"></span><span>Cevabını bulamadın mı? <strong>Instagram’dan yaz</strong></span></a></div><div class="acc" id="faq"></div></div>
+</main>
+<div id="ftr"></div>
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script>initCommon('urunler');</script>
+<script src="js/urun.js"></script>
+</body>
+</html>

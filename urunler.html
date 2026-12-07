@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ürünler — NFC Kartınız</title>
+<meta name="description" content="Standlar 1.200 ₺’den, kartlar 900 ₺’den. Google Yorum, Instagram, WhatsApp, Sahibinden ve 4’lü set.">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+<section class="cat-head"><div class="wrap">
+<div class="nfc-eyebrow">ÜRÜNLER</div>
+<h1>Standlar ve kartlar</h1>
+<p>Her ürün seçtiğin platforma göre önceden kodlanmış gelir. Kutudan çıkar, yerine koy, kullan.</p>
+</div></section>
+<div class="wrap" style="padding-bottom:96px">
+<div class="toolbar"><div class="pills" id="pills"><button type="button" data-f="hepsi" class="on">Hepsi</button><button type="button" data-f="stand">Stand</button><button type="button" data-f="kart">Kart</button></div><small>Stand 1.200 ₺’den · Kart 900 ₺’den</small></div>
+<div id="groups"></div>
+</div>
+</main>
+<div id="ftr"></div>
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script>initCommon('urunler');</script>
+<script>
+(function () {
+  var accents = ['top-signal', 'top-navy', 'top-trust', 'top-touch', 'top-navy'];
+  var blurbs = {
+    stand: 'Ağırlıklı taban, masa ve kasa üstü kullanım. Yapıştırma gerekmez, istediğin zaman yerini değiştirirsin.',
+    kart: 'İnce plaka, yapışkanlı arka yüz. Duvara, vitrin camına ya da tezgâh kenarına yapışır.'
+  };
+  var rules = { stand: 'var(--gradient-signal)', kart: 'linear-gradient(135deg,var(--navy-700),var(--navy-500))' };
+  function group(m) {
+    var cards = CHANNELS.map(function (c, i) {
+      var name = productName(m.key, c.key);
+      return '<a class="pcard ' + accents[i] + '" href="urun.html?model=' + m.key + '&kanal=' + c.key + '">' +
+        '<div class="pic"><img src="' + IMAGES[m.key][c.key] + '" alt="' + name + '" loading="lazy">' + (c.key === 'set' ? '<span class="badge b-navy">Set</span>' : '') + '</div>' +
+        '<div class="body"><h3>' + name + '</h3><p>' + c.blurb + '</p><div class="foot"><span class="price">' + tl(PRICES[m.key][c.key]) + '</span><span class="more">İncele' + icon('arrow-right') + '</span></div></div></a>';
+    }).join('');
+    return '<section class="group" id="' + m.key + '" data-g="' + m.key + '"><div class="group-head"><div><div class="rule" style="background:' + rules[m.key] + '"></div><h2>' + m.plural + '</h2><p>' + blurbs[m.key] + '</p></div><small style="font-size:14px;color:var(--text-muted)">' + CHANNELS.length + ' ürün</small></div><div class="g3">' + cards + '</div></section>';
+  }
+  document.getElementById('groups').innerHTML = MODELS.map(group).join('');
+  var pills = document.querySelectorAll('#pills button');
+  function apply(f) {
+    pills.forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-f') === f); });
+    document.querySelectorAll('[data-g]').forEach(function (g) { g.style.display = (f === 'hepsi' || g.getAttribute('data-g') === f) ? '' : 'none'; });
+  }
+  pills.forEach(function (p) { p.onclick = function () { apply(p.getAttribute('data-f')); }; });
+  var h = location.hash.replace('#', '');
+  if (h === 'stand' || h === 'kart') apply(h);
+})();
+</script>
+</body>
+</html>
